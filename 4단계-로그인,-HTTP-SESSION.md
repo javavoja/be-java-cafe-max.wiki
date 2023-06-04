@@ -2,3 +2,6 @@ Welcome to the be-java-cafe-max wiki!
 
 - HTTP는 STATELESS이다. == 기본적으로 상태를 유지하지 않는다.
 - HTTP에서는 로그인 **상태**를 유지하기 위해 세션과 쿠키를 사용한다.
+- '중요 정보는 서버에서 관리하며... 정보에 접근할 추리불가능하고 중복이 되지않는 키(세션)를 이용해 서버와 클라이언트를 연결하도록 한다.' 
+https://catsbi.oopy.io/0c27061c-204c-4fbf-acfd-418bdc855fd8
+- JAVA SERVLET 클래스에서는 세션 관리자 역할을 하는 Http Session 객체를 제공하므로 이것을 이용해서 세션 생성 조회 삭제와 쿠키 생성을 편리하게 할 수 있다. 
