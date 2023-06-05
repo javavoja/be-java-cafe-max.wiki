@@ -5,4 +5,4 @@ Welcome to the be-java-cafe-max wiki!
 - '중요 정보는 서버에서 관리하며... 정보에 접근할 추리불가능하고 중복이 되지않는 키(세션)를 이용해 서버와 클라이언트를 연결하도록 한다.' 
 https://catsbi.oopy.io/0c27061c-204c-4fbf-acfd-418bdc855fd8 (이 블로그에서는 '쿠키 로그인'과 '세션 로그인'부터 나오지만 미션 요구사항에 따라 'Http Session 로그인'부터 바로 할 수 있다)
 - JAVA SERVLET 클래스에서는 세션 관리자 역할을 하는 Http Session 객체를 제공하므로 이것을 이용해서 세션 생성 조회 삭제와 쿠키 생성을 편리하게 할 수 있다. 
-- HttpServletRequest는 HTTP request 메세지를 개발자가 편하게 파싱할 수 있도록 도와주는 인터페이스이다.
+- HttpServletRequest는 HTTP request 메세지를 개발자가 편하게 파싱할 수 있도록 도와주는 인터페이스이다.https://myeongdev.tistory.com/44
