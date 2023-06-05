@@ -8,13 +8,13 @@ https://catsbi.oopy.io/0c27061c-204c-4fbf-acfd-418bdc855fd8 (이 블로그에서
 - HttpServletRequest는 HTTP request 메세지를 개발자가 편하게 파싱할 수 있도록 도와주는 인터페이스이다. + HttpSession은 request로 부터 들어온 Session을 컨트롤 할 수 있는 인터페이스 이다. https://myeongdev.tistory.com/44
 - 컨트롤러에서 로그인/로그아웃은 @PostMapping이다(Post 개념에 대해 복습 필요)
 - 'Session 메소드들' https://enai.tistory.com/29
-> HttpSession session = request.getSession();
-> HttpSession session = request.getSession(true);
-> HttpSession session = request.getSession(false);
-> setAttribute(String name, Object value)
-> session.setAttribute(이름, 값)
-> getAttribute(String name) : 에 해당하는 세션을 반환하는데 자료형이 Object라서 형변환 필요 
-> String value = (String)session.getAttribute("name");
-> removeAttribute(String name) : 이름으로 식별된 세션을 삭제
-> invalidate() : 모든 세션을 한방에 삭제
+> HttpSession session = request.getSession(); <br>
+> HttpSession session = request.getSession(true); <br>
+> HttpSession session = request.getSession(false); <br>
+> setAttribute(String name, Object value) <br>
+> session.setAttribute(이름, 값) <br>
+> getAttribute(String name) : 에 해당하는 세션을 반환하는데 자료형이 Object라서 형변환 필요 <br>
+> String value = (String)session.getAttribute("name"); <br>
+> removeAttribute(String name) : 이름으로 식별된 세션을 삭제 <br>
+> invalidate() : 모든 세션을 한방에 삭제 <br>
 > 세션 유지 시간 기본 30분 -> 설정 <session-config><session-timeout>30</session-timeout></session-config>
