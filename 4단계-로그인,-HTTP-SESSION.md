@@ -7,3 +7,4 @@ https://catsbi.oopy.io/0c27061c-204c-4fbf-acfd-418bdc855fd8 (이 블로그에서
 - JAVA SERVLET 클래스에서는 세션 관리자 역할을 하는 Http Session 객체를 제공하므로 이것을 이용해서 세션 생성 조회 삭제와 쿠키 생성을 편리하게 할 수 있다. 
 - HttpServletRequest는 HTTP request 메세지를 개발자가 편하게 파싱할 수 있도록 도와주는 인터페이스이다.https://myeongdev.tistory.com/44
 - HttpSession은 request로 부터 들어온 Session을 컨트롤 할 수 있는 인터페이스 이다.
+- 컨트롤러에서 로그인/로그아웃은 @PostMapping이다(Post 개념에 대해 복습 필요)
