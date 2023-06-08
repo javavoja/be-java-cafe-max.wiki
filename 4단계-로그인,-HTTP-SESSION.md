@@ -18,3 +18,6 @@ https://catsbi.oopy.io/0c27061c-204c-4fbf-acfd-418bdc855fd8 (이 블로그에서
 > removeAttribute(String name) : 이름으로 식별된 세션을 삭제 <br>
 > invalidate() : 모든 세션을 한방에 삭제 <br>
 > 세션 유지 시간 기본 30분 -> 설정 <session-config><session-timeout>30</session-timeout></session-config>
+
+<6월 8일>
+- @WebServlet 어노테이션: Spring MVC는 서블릿이 발전된 형태이다. (어느 강의 영상에서 보고 검색) https://byungmin.tistory.com/63
