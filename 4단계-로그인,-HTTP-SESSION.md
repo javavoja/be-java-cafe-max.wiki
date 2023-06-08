@@ -20,4 +20,5 @@ https://catsbi.oopy.io/0c27061c-204c-4fbf-acfd-418bdc855fd8 (이 블로그에서
 > 세션 유지 시간 기본 30분 -> 설정 <session-config><session-timeout>30</session-timeout></session-config>
 
 <6월 8일>
-- @WebServlet 어노테이션: Spring MVC는 서블릿이 발전된 형태이다. (어느 강의 영상에서 보고 검색) https://byungmin.tistory.com/63
+- @WebServlet 어노테이션: Spring MVC는 서블릿이 발전된 형태이다. (유튜브 강의 영상에서 보고 검색) https://byungmin.tistory.com/63
+- HttpSession.setAttribute(String, Object): 왼쪽은 세션 이름, 오른쪽은 아무거나(진짜 아무거나 -> 아무 조건이 없음)
